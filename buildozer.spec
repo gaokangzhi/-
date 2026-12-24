@@ -10,6 +10,8 @@ orientation = landscape
 fullscreen = 1
 android.archs = arm64-v8a, armeabi-v7a
 android.accept_sdk_license = True
+android.skip_update = True
+android.build_tools_version = 37.0.0
 
 [buildozer]
 log_level = 2
