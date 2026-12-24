@@ -1,0 +1,60 @@
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5733594Z   system-images;android-35;google_apis_ps16k;arm64-v8a                            | 5                 | 16 KB Page Size Google APIs ARM 64 v8a System Image               
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5734219Z   system-images;android-35;google_apis_ps16k;x86_64                               | 5                 | 16 KB Page Size Google APIs Intel x86_64 Atom System Image        
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5734835Z   system-images;android-35;google_atd;arm64-v8a                                   | 1                 | Google APIs ATD ARM 64 System Image                               
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5735446Z   system-images;android-35;google_atd;x86_64                                      | 1                 | Google APIs ATD Intel x86_64 Atom System Image                    
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5736071Z   system-images;android-36-ext18;google_apis;arm64-v8a                            | 1                 | Google APIs ARM 64 v8a System Image                               
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5736705Z   system-images;android-36-ext18;google_apis;x86_64                               | 1                 | Google APIs Intel x86_64 Atom System Image                        
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5737347Z   system-images;android-36-ext18;google_apis_playstore;arm64-v8a                  | 1                 | Google Play ARM 64 v8a System Image                               
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5738008Z   system-images;android-36-ext18;google_apis_playstore;x86_64                     | 1                 | Google Play Intel x86_64 Atom System Image                        
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5738659Z   system-images;android-36-ext19;google_apis;arm64-v8a                            | 1                 | Google APIs ARM 64 v8a System Image                               
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5739363Z   system-images;android-36-ext19;google_apis;x86_64                               | 1                 | Google APIs Intel x86_64 Atom System Image                        
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5740253Z   system-images;android-36-ext19;google_apis_playstore;arm64-v8a                  | 1                 | Google Play ARM 64 v8a System Image                               
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5740921Z   system-images;android-36-ext19;google_apis_playstore;x86_64                     | 1                 | Google Play Intel x86_64 Atom System Image                        
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5741571Z   system-images;android-36;android-tv;arm64-v8a                                   | 4                 | Android TV ARM 64 v8a System Image                                
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5742174Z   system-images;android-36;android-tv;x86                                         | 4                 | Android TV Intel x86 Atom System Image                            
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5742766Z   system-images;android-36;android-tv;x86_64                                      | 4                 | Android TV Intel x86_64 Atom System Image                         
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5743392Z   system-images;android-36;android-wear-signed;arm64-v8a                          | 1                 | Wear OS 6.0 ARM 64 v8a System Image (signed)                      
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5744025Z   system-images;android-36;android-wear-signed;x86_64                             | 1                 | Wear OS 6.0 Intel x86_64 Atom System Image (signed)               
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5744647Z   system-images;android-36;aosp_atd;arm64-v8a                                     | 1                 | AOSP ATD ARM 64 System Image                                      
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5745237Z   system-images;android-36;aosp_atd;x86_64                                        | 1                 | AOSP ATD Intel x86_64 Atom System Image                           
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5745823Z   system-images;android-36;default;arm64-v8a                                      | 2                 | ARM 64 v8a System Image                                           
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5746408Z   system-images;android-36;default;x86_64                                         | 2                 | Intel x86_64 Atom System Image                                    
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5747079Z   system-images;android-36;google-tv-ps16k;arm64-v8a                              | 4                 | 16 KB Page Size Google TV ARM 64 v8a System Image                 
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5747710Z   system-images;android-36;google-tv-ps16k;x86_64                                 | 4                 | 16 KB Page Size Google TV Intel x86_64 Atom System Image          
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5748313Z   system-images;android-36;google-tv;arm64-v8a                                    | 4                 | Google TV ARM 64 v8a System Image                                 
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5748905Z   system-images;android-36;google-tv;x86                                          | 4                 | Google TV Intel x86 Atom System Image                             
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5749700Z   system-images;android-36;google-tv;x86_64                                       | 4                 | Google TV Intel x86_64 Atom System Image                          
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5750337Z   system-images;android-36;google_apis;arm64-v8a                                  | 7                 | Google APIs ARM 64 v8a System Image                               
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5750965Z   system-images;android-36;google_apis;x86_64                                     | 7                 | Google APIs Intel x86_64 Atom System Image                        
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5751595Z   system-images;android-36;google_apis_playstore;arm64-v8a                        | 7                 | Google Play ARM 64 v8a System Image                               
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5752237Z   system-images;android-36;google_apis_playstore;x86_64                           | 7                 | Google Play Intel x86_64 Atom System Image                        
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5753027Z   system-images;android-36;google_apis_playstore_ps16k;arm64-v8a                  | 7                 | 16 KB Page Size Google Play ARM 64 v8a System Image               
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5753782Z   system-images;android-36;google_apis_playstore_ps16k;x86_64                     | 7                 | 16 KB Page Size Google Play Intel x86_64 Atom System Image        
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5754425Z   system-images;android-36;google_apis_ps16k;arm64-v8a                            | 7                 | 16 KB Page Size Google APIs ARM 64 v8a System Image               
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5755043Z   system-images;android-36;google_apis_ps16k;x86_64                               | 7                 | 16 KB Page Size Google APIs Intel x86_64 Atom System Image        
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5755655Z   system-images;android-36;google_atd;arm64-v8a                                   | 1                 | Google APIs ATD ARM 64 System Image                               
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5756255Z   system-images;android-36;google_atd;x86_64                                      | 1                 | Google APIs ATD Intel x86_64 Atom System Image                    
+apk	Run buildozer -v android debug	2026-12-24T20:17:12.5756606Z 
+apk	Run buildozer -v android debug	2026-12-24T20:17:13.9586517Z Loading package information...                                                  
+apk	Run buildozer -v android debug	2026-12-24T20:17:13.9811139Z Loading local repository...                                                     
+apk	Run buildozer -v android debug	2026-12-24T20:17:13.9818145Z [                                       ] 3% Loading local repository...        
+apk	Run buildozer -v android debug	2026-12-24T20:17:13.9845790Z [                                       ] 3% Fetch remote repository...         
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.1999074Z [=                                      ] 3% Fetch remote repository...         
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.2526656Z [=                                      ] 4% Fetch remote repository...         
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.2852608Z [=                                      ] 5% Fetch remote repository...         
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.3172115Z [==                                     ] 5% Fetch remote repository...         
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.3790896Z [==                                     ] 6% Fetch remote repository...         
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.4227060Z [==                                     ] 7% Fetch remote repository...         
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.4242462Z [===                                    ] 8% Fetch remote repository...         
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.4359509Z [===                                    ] 8% Computing updates...               
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.4363753Z [===                                    ] 10% Computing updates...              
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.4364341Z                                                                                 
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.4365004Z Warning: Failed to find package build-tools;38.0.0rc2
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.5575215Z [===                                    ] 10% Computing updates...              
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.5576836Z ^[[0m^[[1;30m# Run (expect) ['/home/runner/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager', '--sdk_root=/home/runner/.buildozer/android/platform/android-sdk', 'build-tools;38.0.0rc2']^[[0m
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.5578033Z ^[[0m^[[1;30m# Cwd /home/runner/.buildozer/android/platform/android-sdk^[[0m
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.5578542Z ^[[0m^[[1;30m# Check that aidl can be executed^[[0m
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.5579432Z ^[[0m^[[1;30m# build-tools folder not found /home/runner/.buildozer/android/platform/android-sdk/build-tools^[[0m
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.5580068Z ^[[0m^[[1;30m# Search for Aidl^[[0m
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.5580438Z ^[[0m^[[1;31m# Aidl not found, please install it.^[[0m
+apk	Run buildozer -v android debug	2026-12-24T20:17:14.5759513Z ##[error]Process completed with exit code 1.

@@ -33,7 +33,7 @@ jobs:
           assert n == 1, "buildozer source changed"
           open(a.__file__, "w").write(s)
           PY
-      - name: Preinstall stable build-tools
+      - name: Preinstall stable build-tools and platform
         run: |
           SDK=$HOME/.buildozer/android/platform/android-sdk
           mkdir -p "$SDK"
@@ -41,7 +41,7 @@ jobs:
             curl -sSLo cmdline.zip https://dl.google.com/android/repository/commandlinetools-linux-6514223_latest.zip
             unzip -q cmdline.zip -d "$SDK"
           fi
-          yes | "$SDK/tools/bin/sdkmanager" --sdk_root="$SDK" "build-tools;37.0.0"
+          yes | "$SDK/tools/bin/sdkmanager" --sdk_root="$SDK" "build-tools;37.0.0" "platforms;android-33"
           yes | "$SDK/tools/bin/sdkmanager" --sdk_root="$SDK" --licenses
       - run: buildozer -v android debug
       - uses: actions/upload-artifact@v4
