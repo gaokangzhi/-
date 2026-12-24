@@ -23,6 +23,16 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y zip unzip autoconf automake libtool libtool-bin pkg-config zlib1g-dev libncurses5-dev cmake libffi-dev libssl-dev
           pip install buildozer "cython<3.1" setuptools
+      - name: skip preview build-tools
+        run: |
+          python - <<'PY'
+          import re, buildozer.targets.android as a
+          s = open(a.__file__).read()
+          s, n = re.subn(r"if not line\.strip\(\)\.startswith\(.build-tools;.\):",
+              "if not line.strip().startswith('build-tools;') or 'rc' in line.split()[0]:", s)
+          assert n == 1, "buildozer source changed"
+          open(a.__file__, "w").write(s)
+          PY
       - run: buildozer -v android debug
       - uses: actions/upload-artifact@v4
         with: {name: junqi-apk, path: bin/*.apk}
