@@ -5,7 +5,7 @@ package.domain = org.junqi
 source.dir = .
 source.include_exts = py,ttc
 version = 1.0
-requirements = python3,pygame,pyjnius
+requirements = python3==3.10.12, hostpython3==3.10.12, pygame, pyjnius
 orientation = landscape
 fullscreen = 1
 android.archs = arm64-v8a, armeabi-v7a
